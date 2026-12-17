@@ -1568,3 +1568,6 @@ a[href^="tel:"] { white-space: nowrap; }
 /* Source des chiffres de l'accueil (Pixel, 08/12/2026) */
 .hero-source { margin-top: 14px; font-size: .78rem; line-height: 1.5; color: var(--brume); }
 .chip .cn:not([data-target]) { white-space: nowrap; flex-shrink: 0; font-size: clamp(1.5rem, 1.2rem + .9vw, 2rem); }
+
+.prix-bande{grid-template-columns:minmax(200px,1fr) 3fr}
+@media (max-width:760px){.prix-bande{grid-template-columns:1fr}}
