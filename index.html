@@ -26,6 +26,7 @@
 <link rel="preload" href="assets/fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts.css">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/fermeture-2026.css">
 </head>
 <body class="site p-index">
 
@@ -62,6 +63,44 @@
 </header>
 
 <main id="contenu">
+
+<section id="fermeture-2026" class="fermeture-2026" aria-label="Fermeture de fin d’année" hidden>
+  <div class="fermeture-bandeau">
+    <div class="wrap">
+      <div class="fermeture-info">
+        <strong>Fermeture de fin d’année</strong>
+        <span>28 décembre 2026 – 3 janvier 2027 inclus</span>
+        <span class="fermeture-retour">Réouverture le lundi 4 janvier 2027</span>
+      </div>
+      <button type="button" class="fermeture-close" aria-label="Masquer le bandeau">×</button>
+    </div>
+  </div>
+  <div class="fermeture-encart">
+    <div class="wrap">
+      <div class="fermeture-grille">
+        <div class="fermeture-texte">
+          <div class="fermeture-etiquette">Information de fin d’année</div>
+          <h2>Une petite pause,<em>de nouveaux horizons.</em></h2>
+          <p>Chers clients, stagiaires, apprenants et partenaires, toute l’équipe ORYGIN vous souhaite de très belles fêtes de fin d’année !</p>
+          <p class="fermeture-dates"><strong>Du 28 décembre 2026 au 3 janvier 2027 inclus.</strong>Nous vous retrouvons le lundi 4 janvier 2027.</p>
+          <p class="fermeture-contact">Vous pouvez nous contacter par courriel : <a href="mailto:direction@scop-orygin.com">direction@scop-orygin.com</a></p>
+          <div class="fermeture-actions">
+            <a class="fermeture-mail" href="mailto:direction@scop-orygin.com">Nous écrire</a>
+            <button type="button" class="fermeture-voir" data-affiche>Voir l’affiche en grand</button>
+          </div>
+        </div>
+        <button type="button" class="fermeture-affiche" data-affiche aria-label="Agrandir l’affiche de fermeture">
+          <img width="1080" height="1350" data-src="assets/affiche-fermeture-2026.webp" alt="Affiche de fermeture de la SCOP ORYGIN : du 28 décembre 2026 au 3 janvier 2027 inclus. Réouverture le 4 janvier.">
+        </button>
+      </div>
+    </div>
+  </div>
+  <dialog class="fermeture-dialog" aria-label="Affiche de fermeture en grand">
+    <img width="1080" height="1350" data-src="assets/affiche-fermeture-2026.webp" alt="Affiche de fermeture de fin d’année de la SCOP ORYGIN">
+    <form method="dialog"><button type="submit">Fermer l’affiche</button></form>
+  </dialog>
+</section>
+
 
 <section class="hero-accueil" id="accueil" data-anime>
   <div class="hero-fond" aria-hidden="true">
@@ -249,5 +288,6 @@
 
 <script src="assets/site.js" defer></script>
 <a class="wa-float" href="https://wa.me/594694496467" target="_blank" rel="noopener" aria-label="Nous écrire sur WhatsApp au 06 94 49 64 67 (ouvre WhatsApp)" title="Nous écrire sur WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M9.2 8.6c.3-.3.8-.3 1 .1l.6 1.2c.1.3.1.6-.1.8l-.4.4c.5 1 1.3 1.8 2.3 2.3l.4-.4c.2-.2.5-.3.8-.1l1.2.6c.4.2.4.7.1 1l-.5.5c-.5.5-1.3.6-2 .3-1.8-.8-3.2-2.2-4-4-.3-.7-.2-1.5.3-2z" fill="currentColor" stroke="none"/></svg><span class="wa-sr">WhatsApp</span></a>
+<script src="assets/fermeture-2026.js" defer></script>
 </body>
 </html>
